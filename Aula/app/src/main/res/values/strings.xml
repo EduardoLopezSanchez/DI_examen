@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Aula+</string>
+    <!-- General -->
+    <string name="cd_dark_mode">Alternar modo oscuro</string>
+    <string name="theme_switch_text">🌙</string>
+
+    <!-- Home -->
+    <string name="home_screen_title">Aula+ (Home)</string>
+    <string name="home_title_hint">Título del aviso</string>
+    <string name="home_subject_hint">Materia (DI, SI, DWES...)</string>
+    <string name="home_add_button">Añadir aviso</string>
+    <string name="home_delete_last_button">Borrar último</string>
+    <string name="home_empty_list">Crea un aviso para que se muestre aquí</string>
+    <string name="home_error_layout">Error en el layout: falta EditText dentro del TextInputLayout</string>
+
+    <!-- Login -->
+    <string name="login_title">Aula+ — Login</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Contraseña</string>
+    <string name="login_button">Entrar</string>
+    <string name="no_account_text">¿No tienes cuenta?</string>
+    <string name="register_link">Regístrate</string>
+    <string name="error_email_required">Email obligatorio</string>
+    <string name="error_email_invalid">Email no válido</string>
+    <string name="error_password_required">Contraseña obligatoria</string>
+    <string name="error_password_min_length">Mínimo 6 caracteres</string>
+
+    <!-- Register -->
+    <string name="register_title">Aula+ — Registro</string>
+    <string name="repeat_password_hint">Repetir contraseña</string>
+    <string name="register_button">Crear cuenta</string>
+    <string name="already_have_account_button">Ya tengo cuenta</string>
+    <string name="error_repeat_password_required">Repite la contraseña</string>
+    <string name="error_passwords_match">Las contraseñas no coinciden</string>
+
+    <!-- Auth Errors -->
+    <string name="error_unknown">Error desconocido</string>
+    <string name="error_invalid_credentials">Credenciales inválidas</string>
+    <string name="error_user_not_found">No existe una cuenta con ese email</string>
+    <string name="error_email_already_in_use">Ese email ya está registrado</string>
+    <string name="error_network">Error de red. Revisa tu conexión</string>
+    <string name="error_operation_failed">No se pudo completar la operación</string>
+    
+    <string name="logout">Cerrar sesión</string>
+</resources>
